@@ -2,27 +2,6 @@
 
 Projeto feito para a atividade de testes unitários usando pytest.
 
-## Arquivos
-
-- `validador.py`: classe `Validador` com as validações de CEP, CPF e CNPJ.
-- `test_validador.py`: testes unitários.
-- `requirements.txt`: dependência usada no projeto.
-
-## Como executar
-
-Instale o pytest:
-
-```bash
-pip install -r requirements.txt
-```
-
-Depois execute:
-
-```bash
-pytest -v
-```
-
-## Validações
 
 O CEP pode ser informado com 8 números ou no formato `XXXXX-XXX`.
 
