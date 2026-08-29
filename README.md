@@ -1,14 +1,15 @@
 # Desafio 1 - Testes Unitários
 
-Projeto feito para a atividade de testes unitários usando pytest.
+Projeto da atividade de testes unitários com `pytest`.
 
+O projeto valida:
 
-O CEP pode ser informado com 8 números ou no formato `XXXXX-XXX`.
+* CEP
+* CPF
+* CNPJ
 
-O CPF pode ser informado com 11 números ou no formato `XXX.XXX.XXX-XX`. A validação também confere os dígitos verificadores.
+As validações aceitam os formatos com e sem pontuação e, no caso de CPF e CNPJ, verificam os dígitos.
 
-O CNPJ pode ser informado com 14 números ou no formato `XX.XXX.XXX/XXXX-XX`. A validação também confere os dígitos verificadores.
+Entradas que não são `string` geram `ValueError`.
 
-Quando a entrada não é uma string, os métodos geram `ValueError`.
-
-Os testes estão separados entre casos válidos, inválidos e entradas que não são texto. Também foram usados `fixture` e `parametrize`, conforme solicitado na atividade.
+Os testes usam `fixture` e `parametrize` e estão separados entre casos válidos, inválidos e entradas que não são texto.
